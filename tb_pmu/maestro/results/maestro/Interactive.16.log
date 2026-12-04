@@ -1,0 +1,120 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Dec  4 17:01:19 2026 
+Best design point: 1
+Design specs: 
+	PMU_VSWEEP	corner	NN - 
+	offset_V_sweep		502.3m	No
+	average_V_sweep		2.246	No
+	PMU_ISWEEP	corner	NN - 
+	offset_I_sweep		1.283
+	average_I_sweep		1.908
+	PMU_STATIC_CURRENT	corner	NN - 
+	Iq_LDO		55.52u	Yes
+	Iq_BGR		2.821m	No
+	BGR_TEMP	corner	NN - 
+	offset_TEMP_sweep		1.453m	Yes
+	average_TEMP_sweep		22.87m	No
+	PMU_PSRR	corner	NN - 
+	PSRR_LDO_100k		12.38	No
+	PSRR_BGR_100k		-56.55	Yes
+	PMU_NOISE	corner	NN - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		209.7m
+	startup	corner	NN - 
+	PMU_VSWEEP	corner	Corners_0 - 
+	offset_V_sweep		500.1m	No
+	average_V_sweep		2.249	No
+	PMU_ISWEEP	corner	Corners_0 - 
+	offset_I_sweep		1.415
+	average_I_sweep		2.439
+	PMU_STATIC_CURRENT	corner	Corners_0 - 
+	Iq_LDO		57.59u	Yes
+	Iq_BGR		3.185m	No
+	BGR_TEMP	corner	Corners_0 - 
+	offset_TEMP_sweep		185.4u	Yes
+	average_TEMP_sweep		26.1m	No
+	PMU_PSRR	corner	Corners_0 - 
+	PSRR_LDO_100k		270.2m	No
+	PSRR_BGR_100k		-55.83	Yes
+	PMU_NOISE	corner	Corners_0 - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		20.07m
+	startup	corner	Corners_0 - 
+	PMU_VSWEEP	corner	Corners_1 - 
+	offset_V_sweep		508.4m	No
+	average_V_sweep		2.239	No
+	PMU_ISWEEP	corner	Corners_1 - 
+	offset_I_sweep		989.3m
+	average_I_sweep		1.295
+	PMU_STATIC_CURRENT	corner	Corners_1 - 
+	Iq_LDO		56.38u	Yes
+	Iq_BGR		2.727m	No
+	BGR_TEMP	corner	Corners_1 - 
+	offset_TEMP_sweep		298u	Yes
+	average_TEMP_sweep		22.04m	No
+	PMU_PSRR	corner	Corners_1 - 
+	PSRR_LDO_100k		-1.093	No
+	PSRR_BGR_100k		-56.68	Yes
+	PMU_NOISE	corner	Corners_1 - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		209m
+	startup	corner	Corners_1 - 
+	PMU_VSWEEP	corner	Corners_2 - 
+	offset_V_sweep		500.7m	No
+	average_V_sweep		2.248	No
+	PMU_ISWEEP	corner	Corners_2 - 
+	offset_I_sweep		1.205
+	average_I_sweep		2.257
+	PMU_STATIC_CURRENT	corner	Corners_2 - 
+	Iq_LDO		54.62u	Yes
+	Iq_BGR		2.806m	No
+	BGR_TEMP	corner	Corners_2 - 
+	offset_TEMP_sweep		2.988m	No
+	average_TEMP_sweep		22.96m	No
+	PMU_PSRR	corner	Corners_2 - 
+	PSRR_LDO_100k		1.328	No
+	PSRR_BGR_100k		-56.59	Yes
+	PMU_NOISE	corner	Corners_2 - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		46.26m
+	startup	corner	Corners_2 - 
+	PMU_VSWEEP	corner	Corners_3 - 
+	offset_V_sweep		1.175	No
+	average_V_sweep		1.602	No
+	PMU_ISWEEP	corner	Corners_3 - 
+	offset_I_sweep		53.42m
+	average_I_sweep		1.337
+	PMU_STATIC_CURRENT	corner	Corners_3 - 
+	Iq_LDO		53.36u	Yes
+	Iq_BGR		2.336m	No
+	BGR_TEMP	corner	Corners_3 - 
+	offset_TEMP_sweep		2.667m	No
+	average_TEMP_sweep		19.07m	No
+	PMU_PSRR	corner	Corners_3 - 
+	PSRR_LDO_100k		-2.675	No
+	PSRR_BGR_100k		-57.44	Yes
+	PMU_NOISE	corner	Corners_3 - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		188m
+	startup	corner	Corners_3 - 
+	PMU_VSWEEP	corner	Nominal - 
+	offset_V_sweep		502.3m	No
+	average_V_sweep		2.246	No
+	PMU_ISWEEP	corner	Nominal - 
+	offset_I_sweep		1.283
+	average_I_sweep		1.908
+	PMU_STATIC_CURRENT	corner	Nominal - 
+	Iq_LDO		55.52u	Yes
+	Iq_BGR		2.821m	No
+	BGR_TEMP	corner	Nominal - 
+	offset_TEMP_sweep		1.453m	Yes
+	average_TEMP_sweep		22.87m	No
+	PMU_PSRR	corner	Nominal - 
+	PSRR_LDO_100k		12.38	No
+	PSRR_BGR_100k		-56.55	Yes
+	PMU_NOISE	corner	Nominal - 
+	sqrt(integ(getData("out" ?result "noise") 0.1 100 " "))		209.7m
+	startup	corner	Nominal - 
+Design parameters: 
+
+Interactive.16
+Number of points completed: 1
+Number of simulation errors: 1
+Interactive.16 completed. 
+Current time: Fri Dec  4 17:03:08 2026 

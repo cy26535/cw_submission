@@ -1,0 +1,30 @@
+Starting Single Run, Sweeps and Corners...
+
+Current time: Fri Dec  4 16:08:58 2026 
+Best design point: 1
+Design specs: 
+	PMU_PSRR	corner	NN - 
+	PSRR_LDO_100k		12.38	No
+	PSRR_BGR_100k		-61.03	Yes
+	PMU_PSRR	corner	Corners_0 - 
+	PSRR_LDO_100k		270.2m	No
+	PSRR_BGR_100k		-59.05	Yes
+	PMU_PSRR	corner	Corners_1 - 
+	PSRR_LDO_100k		-1.093	No
+	PSRR_BGR_100k		-62.63	Yes
+	PMU_PSRR	corner	Corners_2 - 
+	PSRR_LDO_100k		1.328	No
+	PSRR_BGR_100k		-59.75	Yes
+	PMU_PSRR	corner	Corners_3 - 
+	PSRR_LDO_100k		-2.675	No
+	PSRR_BGR_100k		-63.33	Yes
+	PMU_PSRR	corner	Nominal - 
+	PSRR_LDO_100k		12.38	No
+	PSRR_BGR_100k		-61.03	Yes
+Design parameters: 
+
+Interactive.10
+Number of points completed: 1
+Number of simulation errors: 0
+Interactive.10 completed. 
+Current time: Fri Dec  4 16:09:18 2026 
