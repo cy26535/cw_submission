@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      cy26535
+HostName                       it102898.wks.bris.ac.uk
+ProcessIdentifier              187605
+ProcessCreationTime_UTC        1796389807
+ProcessCreationTime_Readable   Fri Dec  4 13:10:07 2026 GMT
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/cy26535/cw_submission/bandgap_reference/schematic/sch.oa.cdslck
+TimeEditLocked                 Fri Dec  4 13:20:01 2026 GMT
