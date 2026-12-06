@@ -566,7 +566,7 @@
 		</models>
 	</active>
 	<history>History
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.109
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.136
 			<checkpoint>
 				<jobcontrolmode>LSCS</jobcontrolmode>
 				<corners>
@@ -621,7 +621,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -675,7 +675,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -729,7 +729,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -784,7 +784,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -843,7 +843,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -902,7 +902,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -956,7 +956,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.109</value>
+								<value>Interactive.136</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -991,8 +991,8 @@
 					<test>PMU_ISWEEP</test>
 					<test>PMU_STATIC_CURRENT</test>
 					<test>BGR_TEMP</test>
-					<test>startup</test>
 					<test>PMU_NOISE</test>
+					<test>startup</test>
 				</disabledtests>
 				<checksasserts netlist="0">
 					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
@@ -1138,27 +1138,27 @@
 				</models>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Dec 6 00:54:36 2026</timestamp>
-			<uuid>{7f62dce8-07b6-45e4-945d-53d9e9e97c68}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.109.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.109.rdb</simresults>
+			<timestamp>Dec 6 02:14:09 2026</timestamp>
+			<uuid>{174983ff-d08a-4163-a464-4239b65c7913}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.136.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.136.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_005436089</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.109</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.109</simdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021409889</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.136</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.136</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.109.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.109.log</runlogfile>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.136.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.136.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.110
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.137
 			<checkpoint>
 				<jobcontrolmode>LSCS</jobcontrolmode>
 				<corners>
@@ -1213,7 +1213,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1267,7 +1267,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1321,7 +1321,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1376,7 +1376,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1435,7 +1435,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1494,7 +1494,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1548,7 +1548,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.110</value>
+								<value>Interactive.137</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -1580,1184 +1580,9 @@
 				</tests>
 				<disabledtests>
 					<test>DC</test>
-				</disabledtests>
-				<checksasserts netlist="0">
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
-					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
-					<test netlist="0" netlistscope="all">DC</test>
-					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
-					<test netlist="0" netlistscope="all">startup</test>
-					<test netlist="0" netlistscope="all">BGR_TEMP</test>
-					<test netlist="0" netlistscope="all">PMU_PSRR</test>
-					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
-					<test netlist="0" netlistscope="all">PMU_NOISE</test>
-				</checksasserts>
-				<plottingoptions>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>plottingmode
-						<value>Append</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>autoplotmode
-						<value>Replace</value>
-					</plottingoption>
-				</plottingoptions>
-				<exploreroptions>
-					<exploreroption>waveformtemplate
-						<value>(None)</value>
-					</exploreroption>
-					<exploreroption>autoplotmode
-						<value>Replace</value>
-					</exploreroption>
-				</exploreroptions>
-				<incrementalsimulationoptions>
-					<incrementalSimulation>0</incrementalSimulation>
-				</incrementalsimulationoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<incrementalsimsetup>
-					<useincremental>0</useincremental>
-					<reusenetlist>0</reusenetlist>
-					<reusesaverunhist>0</reusesaverunhist>
-					<copyreferenceresults>1</copyreferenceresults>
-				</incrementalsimsetup>
-				<vars></vars>
-				<specs>
-					<spec>PMU_STATIC_CURRENT.Iq_LDO
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_LDO</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_STATIC_CURRENT.Iq_BGR
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_BGR</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.offset_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>offset_TEMP_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>2m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.average_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>average_TEMP_sweep</resname>
-						<specType>range</specType>
-						<min>1.245</min>
-						<max>1.255</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_LDO_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_LDO_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_BGR_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_BGR_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.average_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>average_V_sweep</resname>
-						<specType>range</specType>
-						<min>1.79</min>
-						<max>1.81</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.offset_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>offset_V_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>10m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-				</specs>
-				<models>
-					<model>gpdk.scs
-						<modeltest>All</modeltest>
-						<modelblock>Global</modelblock>
-					</model>
-				</models>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 6 00:55:23 2026</timestamp>
-			<uuid>{eca1b2f2-9331-4cea-9d05-35ec9d752aba}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.110.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.110.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_005523650</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.110</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.110</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.110.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.110.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.111
-			<checkpoint>
-				<jobcontrolmode>LSCS</jobcontrolmode>
-				<corners>
-					<corner enabled="1">_default</corner>
-					<corner enabled="1">NN
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"NN"</modelsection>
-							</model>
-						</models>
-					</corner>
-					<corner enabled="1">Corners
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
-							</model>
-						</models>
-					</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">PMU_VSWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1M</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_ISWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>1k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_STATIC_CURRENT
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1G</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<outputs></outputs>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">BGR_TEMP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>offset_TEMP_sweep
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_PSRR
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>PSRR_LDO_out
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_NOISE
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">startup
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic_startup</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.111</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>0.5p</value>
-							</var>
-							<var>r_load
-								<value>90</value>
-							</var>
-							<var>v_dc
-								<value>0</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<disabledtests>
-					<test>DC</test>
-				</disabledtests>
-				<checksasserts netlist="0">
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
-					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
-					<test netlist="0" netlistscope="all">DC</test>
-					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
-					<test netlist="0" netlistscope="all">startup</test>
-					<test netlist="0" netlistscope="all">BGR_TEMP</test>
-					<test netlist="0" netlistscope="all">PMU_PSRR</test>
-					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
-					<test netlist="0" netlistscope="all">PMU_NOISE</test>
-				</checksasserts>
-				<plottingoptions>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>plottingmode
-						<value>Append</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>autoplotmode
-						<value>Replace</value>
-					</plottingoption>
-				</plottingoptions>
-				<exploreroptions>
-					<exploreroption>waveformtemplate
-						<value>(None)</value>
-					</exploreroption>
-					<exploreroption>autoplotmode
-						<value>Replace</value>
-					</exploreroption>
-				</exploreroptions>
-				<incrementalsimulationoptions>
-					<incrementalSimulation>0</incrementalSimulation>
-				</incrementalsimulationoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<incrementalsimsetup>
-					<useincremental>0</useincremental>
-					<reusenetlist>0</reusenetlist>
-					<reusesaverunhist>0</reusesaverunhist>
-					<copyreferenceresults>1</copyreferenceresults>
-				</incrementalsimsetup>
-				<vars></vars>
-				<specs>
-					<spec>PMU_STATIC_CURRENT.Iq_LDO
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_LDO</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_STATIC_CURRENT.Iq_BGR
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_BGR</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.offset_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>offset_TEMP_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>2m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.average_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>average_TEMP_sweep</resname>
-						<specType>range</specType>
-						<min>1.245</min>
-						<max>1.255</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_LDO_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_LDO_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_BGR_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_BGR_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.average_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>average_V_sweep</resname>
-						<specType>range</specType>
-						<min>1.79</min>
-						<max>1.81</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.offset_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>offset_V_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>10m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-				</specs>
-				<models>
-					<model>gpdk.scs
-						<modeltest>All</modeltest>
-						<modelblock>Global</modelblock>
-					</model>
-				</models>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 6 01:01:03 2026</timestamp>
-			<uuid>{ab94a3bb-e71e-48b6-924b-0c246ccb4915}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.111.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.111.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_010103903</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.111</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.111</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.111.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.111.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.112
-			<checkpoint>
-				<jobcontrolmode>LSCS</jobcontrolmode>
-				<corners>
-					<corner enabled="1">_default</corner>
-					<corner enabled="1">NN
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"NN"</modelsection>
-							</model>
-						</models>
-					</corner>
-					<corner enabled="1">Corners
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
-							</model>
-						</models>
-					</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">PMU_VSWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1M</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_ISWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>1k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_STATIC_CURRENT
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1G</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<outputs></outputs>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">BGR_TEMP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>offset_TEMP_sweep
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_PSRR
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>PSRR_LDO_out
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_NOISE
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">startup
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic_startup</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.112</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>0.5p</value>
-							</var>
-							<var>r_load
-								<value>90</value>
-							</var>
-							<var>v_dc
-								<value>0</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<disabledtests>
-					<test>DC</test>
-					<test>PMU_VSWEEP</test>
 					<test>PMU_ISWEEP</test>
 					<test>PMU_STATIC_CURRENT</test>
-					<test>PMU_PSRR</test>
+					<test>BGR_TEMP</test>
 					<test>PMU_NOISE</test>
 					<test>startup</test>
 				</disabledtests>
@@ -2905,27 +1730,27 @@
 				</models>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Dec 6 01:10:58 2026</timestamp>
-			<uuid>{f13257ca-ba51-4546-b5e3-524a714baff5}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.112.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.112.rdb</simresults>
+			<timestamp>Dec 6 02:16:00 2026</timestamp>
+			<uuid>{80c4fd8f-8848-442d-8462-af2211a8baab}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.137.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.137.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011058700</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.112</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.112</simdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021600941</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.137</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.137</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.112.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.112.log</runlogfile>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.137.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.137.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.113
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.138
 			<checkpoint>
 				<jobcontrolmode>LSCS</jobcontrolmode>
 				<corners>
@@ -2980,7 +1805,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3034,7 +1859,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3088,7 +1913,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3143,7 +1968,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3202,7 +2027,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3261,7 +2086,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3315,7 +2140,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.113</value>
+								<value>Interactive.138</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3347,10 +2172,9 @@
 				</tests>
 				<disabledtests>
 					<test>DC</test>
-					<test>PMU_VSWEEP</test>
 					<test>PMU_ISWEEP</test>
 					<test>PMU_STATIC_CURRENT</test>
-					<test>PMU_PSRR</test>
+					<test>BGR_TEMP</test>
 					<test>PMU_NOISE</test>
 					<test>startup</test>
 				</disabledtests>
@@ -3498,27 +2322,27 @@
 				</models>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Dec 6 01:11:53 2026</timestamp>
-			<uuid>{dc87a819-f463-4414-888e-b3649e7b3ec5}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.113.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.113.rdb</simresults>
+			<timestamp>Dec 6 02:16:56 2026</timestamp>
+			<uuid>{4dc52dc9-85f2-4db8-96b6-06af8a355618}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.138.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.138.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011153239</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.113</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.113</simdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021656224</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.138</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.138</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.113.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.113.log</runlogfile>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.138.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.138.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.114
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.139
 			<checkpoint>
 				<jobcontrolmode>LSCS</jobcontrolmode>
 				<corners>
@@ -3573,7 +2397,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3627,7 +2451,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3681,7 +2505,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3736,7 +2560,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3795,7 +2619,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3854,7 +2678,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3908,7 +2732,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.114</value>
+								<value>Interactive.139</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -3940,10 +2764,9 @@
 				</tests>
 				<disabledtests>
 					<test>DC</test>
-					<test>PMU_VSWEEP</test>
 					<test>PMU_ISWEEP</test>
 					<test>PMU_STATIC_CURRENT</test>
-					<test>PMU_PSRR</test>
+					<test>BGR_TEMP</test>
 					<test>PMU_NOISE</test>
 					<test>startup</test>
 				</disabledtests>
@@ -4091,27 +2914,27 @@
 				</models>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Dec 6 01:12:31 2026</timestamp>
-			<uuid>{007ba638-3b37-4493-84f8-4cb0819713e9}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.114.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.114.rdb</simresults>
+			<timestamp>Dec 6 02:17:42 2026</timestamp>
+			<uuid>{d8d8feef-57c1-498b-951c-e302aa63cfe1}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.139.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.139.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011231633</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.114</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.114</simdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021742777</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.139</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.139</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.114.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.114.log</runlogfile>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.139.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.139.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.115
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.140
 			<checkpoint>
 				<jobcontrolmode>LSCS</jobcontrolmode>
 				<corners>
@@ -4166,7 +2989,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4220,7 +3043,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4274,7 +3097,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4329,7 +3152,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4388,7 +3211,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4447,7 +3270,7 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4501,7 +3324,2967 @@
 								<value>$AXL_SETUPDB_DIR/test_states</value>
 							</option>
 							<option>state
-								<value>Interactive.115</value>
+								<value>Interactive.140</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>0.5p</value>
+							</var>
+							<var>r_load
+								<value>90</value>
+							</var>
+							<var>v_dc
+								<value>0</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<disabledtests>
+					<test>DC</test>
+					<test>PMU_ISWEEP</test>
+					<test>PMU_STATIC_CURRENT</test>
+					<test>BGR_TEMP</test>
+					<test>PMU_NOISE</test>
+					<test>startup</test>
+				</disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
+					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
+					<test netlist="0" netlistscope="all">DC</test>
+					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
+					<test netlist="0" netlistscope="all">startup</test>
+					<test netlist="0" netlistscope="all">BGR_TEMP</test>
+					<test netlist="0" netlistscope="all">PMU_PSRR</test>
+					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
+					<test netlist="0" netlistscope="all">PMU_NOISE</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>autoplotmode
+						<value>Replace</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+					<exploreroption>autoplotmode
+						<value>Replace</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<incrementalsimsetup>
+					<useincremental>0</useincremental>
+					<reusenetlist>0</reusenetlist>
+					<reusesaverunhist>0</reusesaverunhist>
+					<copyreferenceresults>1</copyreferenceresults>
+				</incrementalsimsetup>
+				<vars></vars>
+				<specs>
+					<spec>PMU_STATIC_CURRENT.Iq_LDO
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_LDO</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_STATIC_CURRENT.Iq_BGR
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_BGR</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.offset_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>offset_TEMP_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>2m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.average_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>average_TEMP_sweep</resname>
+						<specType>range</specType>
+						<min>1.245</min>
+						<max>1.255</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_LDO_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_LDO_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_BGR_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_BGR_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.average_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>average_V_sweep</resname>
+						<specType>range</specType>
+						<min>1.79</min>
+						<max>1.81</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.offset_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>offset_V_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>10m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+				</specs>
+				<models>
+					<model>gpdk.scs
+						<modeltest>All</modeltest>
+						<modelblock>Global</modelblock>
+					</model>
+				</models>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 6 02:18:31 2026</timestamp>
+			<uuid>{f784ab4e-3f4c-4f6c-8914-c439ee112e2e}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.140.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.140.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021831048</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.140</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.140</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.140.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.140.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.141
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+					<corner enabled="1">NN
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"NN"</modelsection>
+							</model>
+						</models>
+					</corner>
+					<corner enabled="1">Corners
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
+							</model>
+						</models>
+					</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">PMU_VSWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1M</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_ISWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>1k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_STATIC_CURRENT
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1G</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<outputs></outputs>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">BGR_TEMP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>offset_TEMP_sweep
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_PSRR
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>PSRR_LDO_out
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_NOISE
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">startup
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic_startup</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.141</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>0.5p</value>
+							</var>
+							<var>r_load
+								<value>90</value>
+							</var>
+							<var>v_dc
+								<value>0</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<disabledtests>
+					<test>DC</test>
+					<test>PMU_ISWEEP</test>
+					<test>PMU_STATIC_CURRENT</test>
+					<test>BGR_TEMP</test>
+					<test>PMU_NOISE</test>
+					<test>startup</test>
+				</disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
+					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
+					<test netlist="0" netlistscope="all">DC</test>
+					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
+					<test netlist="0" netlistscope="all">startup</test>
+					<test netlist="0" netlistscope="all">BGR_TEMP</test>
+					<test netlist="0" netlistscope="all">PMU_PSRR</test>
+					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
+					<test netlist="0" netlistscope="all">PMU_NOISE</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>autoplotmode
+						<value>Replace</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+					<exploreroption>autoplotmode
+						<value>Replace</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<incrementalsimsetup>
+					<useincremental>0</useincremental>
+					<reusenetlist>0</reusenetlist>
+					<reusesaverunhist>0</reusesaverunhist>
+					<copyreferenceresults>1</copyreferenceresults>
+				</incrementalsimsetup>
+				<vars></vars>
+				<specs>
+					<spec>PMU_STATIC_CURRENT.Iq_LDO
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_LDO</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_STATIC_CURRENT.Iq_BGR
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_BGR</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.offset_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>offset_TEMP_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>2m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.average_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>average_TEMP_sweep</resname>
+						<specType>range</specType>
+						<min>1.245</min>
+						<max>1.255</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_LDO_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_LDO_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_BGR_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_BGR_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.average_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>average_V_sweep</resname>
+						<specType>range</specType>
+						<min>1.79</min>
+						<max>1.81</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.offset_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>offset_V_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>10m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+				</specs>
+				<models>
+					<model>gpdk.scs
+						<modeltest>All</modeltest>
+						<modelblock>Global</modelblock>
+					</model>
+				</models>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 6 02:19:27 2026</timestamp>
+			<uuid>{12224a89-413b-46bb-bbcf-7fa3866dcbd8}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.141.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.141.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_021927786</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.141</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.141</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.141.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.141.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.142
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+					<corner enabled="1">NN
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"NN"</modelsection>
+							</model>
+						</models>
+					</corner>
+					<corner enabled="1">Corners
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
+							</model>
+						</models>
+					</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">PMU_VSWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1M</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_ISWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>1k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_STATIC_CURRENT
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1G</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<outputs></outputs>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">BGR_TEMP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>offset_TEMP_sweep
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_PSRR
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>PSRR_LDO_out
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_NOISE
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">startup
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic_startup</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.142</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>0.5p</value>
+							</var>
+							<var>r_load
+								<value>90</value>
+							</var>
+							<var>v_dc
+								<value>0</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<disabledtests>
+					<test>DC</test>
+					<test>PMU_ISWEEP</test>
+					<test>PMU_STATIC_CURRENT</test>
+					<test>BGR_TEMP</test>
+					<test>PMU_NOISE</test>
+					<test>startup</test>
+				</disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
+					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
+					<test netlist="0" netlistscope="all">DC</test>
+					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
+					<test netlist="0" netlistscope="all">startup</test>
+					<test netlist="0" netlistscope="all">BGR_TEMP</test>
+					<test netlist="0" netlistscope="all">PMU_PSRR</test>
+					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
+					<test netlist="0" netlistscope="all">PMU_NOISE</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>autoplotmode
+						<value>Replace</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+					<exploreroption>autoplotmode
+						<value>Replace</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<incrementalsimsetup>
+					<useincremental>0</useincremental>
+					<reusenetlist>0</reusenetlist>
+					<reusesaverunhist>0</reusesaverunhist>
+					<copyreferenceresults>1</copyreferenceresults>
+				</incrementalsimsetup>
+				<vars></vars>
+				<specs>
+					<spec>PMU_STATIC_CURRENT.Iq_LDO
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_LDO</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_STATIC_CURRENT.Iq_BGR
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_BGR</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.offset_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>offset_TEMP_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>2m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.average_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>average_TEMP_sweep</resname>
+						<specType>range</specType>
+						<min>1.245</min>
+						<max>1.255</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_LDO_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_LDO_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_BGR_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_BGR_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.average_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>average_V_sweep</resname>
+						<specType>range</specType>
+						<min>1.79</min>
+						<max>1.81</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.offset_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>offset_V_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>10m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+				</specs>
+				<models>
+					<model>gpdk.scs
+						<modeltest>All</modeltest>
+						<modelblock>Global</modelblock>
+					</model>
+				</models>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 6 02:20:28 2026</timestamp>
+			<uuid>{fa7ed627-f7f6-4334-917b-8c5ad9b76552}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.142.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.142.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_022028039</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.142</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.142</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.142.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.142.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.143
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+					<corner enabled="1">NN
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"NN"</modelsection>
+							</model>
+						</models>
+					</corner>
+					<corner enabled="1">Corners
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
+							</model>
+						</models>
+					</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">PMU_VSWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1M</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_ISWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>1k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_STATIC_CURRENT
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1G</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<outputs></outputs>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">BGR_TEMP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>offset_TEMP_sweep
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_PSRR
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>PSRR_LDO_out
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_NOISE
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">startup
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic_startup</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.143</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>0.5p</value>
+							</var>
+							<var>r_load
+								<value>90</value>
+							</var>
+							<var>v_dc
+								<value>0</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<disabledtests>
+					<test>DC</test>
+					<test>PMU_ISWEEP</test>
+					<test>PMU_STATIC_CURRENT</test>
+					<test>BGR_TEMP</test>
+					<test>PMU_NOISE</test>
+					<test>startup</test>
+				</disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
+					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
+					<test netlist="0" netlistscope="all">DC</test>
+					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
+					<test netlist="0" netlistscope="all">startup</test>
+					<test netlist="0" netlistscope="all">BGR_TEMP</test>
+					<test netlist="0" netlistscope="all">PMU_PSRR</test>
+					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
+					<test netlist="0" netlistscope="all">PMU_NOISE</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>autoplotmode
+						<value>Replace</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+					<exploreroption>autoplotmode
+						<value>Replace</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<incrementalsimsetup>
+					<useincremental>0</useincremental>
+					<reusenetlist>0</reusenetlist>
+					<reusesaverunhist>0</reusesaverunhist>
+					<copyreferenceresults>1</copyreferenceresults>
+				</incrementalsimsetup>
+				<vars></vars>
+				<specs>
+					<spec>PMU_STATIC_CURRENT.Iq_LDO
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_LDO</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_STATIC_CURRENT.Iq_BGR
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_BGR</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.offset_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>offset_TEMP_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>2m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.average_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>average_TEMP_sweep</resname>
+						<specType>range</specType>
+						<min>1.245</min>
+						<max>1.255</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_LDO_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_LDO_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_BGR_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_BGR_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.average_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>average_V_sweep</resname>
+						<specType>range</specType>
+						<min>1.79</min>
+						<max>1.81</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.offset_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>offset_V_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>10m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+				</specs>
+				<models>
+					<model>gpdk.scs
+						<modeltest>All</modeltest>
+						<modelblock>Global</modelblock>
+					</model>
+				</models>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 6 02:21:19 2026</timestamp>
+			<uuid>{a96a22c2-8251-46cb-b64a-3cff3d5bdab8}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.143.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.143.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_022119797</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.143</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.143</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.143.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.143.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.144
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+					<corner enabled="1">NN
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"NN"</modelsection>
+							</model>
+						</models>
+					</corner>
+					<corner enabled="1">Corners
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
+							</model>
+						</models>
+					</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">PMU_VSWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1M</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_ISWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>1k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_STATIC_CURRENT
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1G</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<outputs></outputs>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">BGR_TEMP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>offset_TEMP_sweep
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_PSRR
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>PSRR_LDO_out
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_NOISE
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">startup
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic_startup</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.144</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>0.5p</value>
+							</var>
+							<var>r_load
+								<value>90</value>
+							</var>
+							<var>v_dc
+								<value>0</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+						</origoptions>
+					</test>
+				</tests>
+				<disabledtests>
+					<test>DC</test>
+					<test>PMU_ISWEEP</test>
+					<test>PMU_STATIC_CURRENT</test>
+					<test>BGR_TEMP</test>
+					<test>PMU_NOISE</test>
+					<test>startup</test>
+				</disabledtests>
+				<checksasserts netlist="0">
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
+					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
+					<test netlist="0" netlistscope="all">DC</test>
+					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
+					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
+					<test netlist="0" netlistscope="all">startup</test>
+					<test netlist="0" netlistscope="all">BGR_TEMP</test>
+					<test netlist="0" netlistscope="all">PMU_PSRR</test>
+					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
+					<test netlist="0" netlistscope="all">PMU_NOISE</test>
+				</checksasserts>
+				<plottingoptions>
+					<plottingoption>waveformtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>plottingmode
+						<value>Append</value>
+					</plottingoption>
+					<plottingoption>plottype
+						<value>None</value>
+					</plottingoption>
+					<plottingoption>usewaveformtemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>useMaestroPlottingTemplate
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>allplottingtemplates
+						<value></value>
+					</plottingoption>
+					<plottingoption>defaultplottingtemplate
+						<value></value>
+					</plottingoption>
+					<plottingoption>distributedplot_enabled
+						<value>no</value>
+					</plottingoption>
+					<plottingoption>autoplotmode
+						<value>Replace</value>
+					</plottingoption>
+				</plottingoptions>
+				<exploreroptions>
+					<exploreroption>waveformtemplate
+						<value>(None)</value>
+					</exploreroption>
+					<exploreroption>autoplotmode
+						<value>Replace</value>
+					</exploreroption>
+				</exploreroptions>
+				<incrementalsimulationoptions>
+					<incrementalSimulation>0</incrementalSimulation>
+				</incrementalsimulationoptions>
+				<overwritehistoryname>Interactive.0</overwritehistoryname>
+				<incrementalsimsetup>
+					<useincremental>0</useincremental>
+					<reusenetlist>0</reusenetlist>
+					<reusesaverunhist>0</reusesaverunhist>
+					<copyreferenceresults>1</copyreferenceresults>
+				</incrementalsimsetup>
+				<vars></vars>
+				<specs>
+					<spec>PMU_STATIC_CURRENT.Iq_LDO
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_LDO</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_STATIC_CURRENT.Iq_BGR
+						<testname>PMU_STATIC_CURRENT</testname>
+						<resname>Iq_BGR</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>100u</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.offset_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>offset_TEMP_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>2m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>BGR_TEMP.average_TEMP_sweep
+						<testname>BGR_TEMP</testname>
+						<resname>average_TEMP_sweep</resname>
+						<specType>range</specType>
+						<min>1.245</min>
+						<max>1.255</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_LDO_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_LDO_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_PSRR.PSRR_BGR_100k
+						<testname>PMU_PSRR</testname>
+						<resname>PSRR_BGR_100k</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>-40</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.average_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>average_V_sweep</resname>
+						<specType>range</specType>
+						<min>1.79</min>
+						<max>1.81</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+					<spec>PMU_VSWEEP.offset_V_sweep
+						<testname>PMU_VSWEEP</testname>
+						<resname>offset_V_sweep</resname>
+						<specType>lt</specType>
+						<min></min>
+						<max>10m</max>
+						<target></target>
+						<tol></tol>
+					</spec>
+				</specs>
+				<models>
+					<model>gpdk.scs
+						<modeltest>All</modeltest>
+						<modelblock>Global</modelblock>
+					</model>
+				</models>
+				<sortVariableValues>0</sortVariableValues>
+			</checkpoint>
+			<timestamp>Dec 6 02:22:16 2026</timestamp>
+			<uuid>{2d1f9642-9c29-4e73-aaf3-e56a19dfcdd5}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.144.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.144.rdb</simresults>
+			<rawdatadelstrategy>SaveAll
+				<simdatasavemode>All</simdatasavemode>
+			</rawdatadelstrategy>
+			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
+			<netlistdelstrategy>SaveAll</netlistdelstrategy>
+			<uselocalpsfdir>false</uselocalpsfdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_022216090</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.144</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.144</simdir>
+			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
+			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.144.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.144.log</runlogfile>
+			<schematicpoint></schematicpoint>
+			<test>all</test>
+		</historyentry>
+		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.145
+			<checkpoint>
+				<jobcontrolmode>LSCS</jobcontrolmode>
+				<corners>
+					<corner enabled="1">_default</corner>
+					<corner enabled="1">NN
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"NN"</modelsection>
+							</model>
+						</models>
+					</corner>
+					<corner enabled="1">Corners
+						<models>
+							<model enabled="1">gpdk.scs
+								<modeltest>All</modeltest>
+								<modelblock>Global</modelblock>
+								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
+								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
+							</model>
+						</models>
+					</corner>
+				</corners>
+				<extensions>
+					<extension>Parasitics
+						<callback>_parSetupDBExtensionCB</callback>
+						<iconvalue></iconvalue>
+						<icontype></icontype>
+					</extension>
+				</extensions>
+				<currentmode>Single Run, Sweeps and Corners</currentmode>
+				<overwritehistory>0</overwritehistory>
+				<tests>
+					<test enabled="1">PMU_VSWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1M</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_ISWEEP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>1k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">PMU_STATIC_CURRENT
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>1G</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<outputs></outputs>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">BGR_TEMP
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1f</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>offset_TEMP_sweep
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_PSRR
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+						<outputs>
+							<output>PSRR_LDO_out
+								<evalType>point</evalType>
+							</output>
+						</outputs>
+					</test>
+					<test enabled="1">PMU_NOISE
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
+							</option>
+						</tooloptions>
+						<vars>
+							<var>c_load
+								<value>1p</value>
+							</var>
+							<var>r_load
+								<value>10k</value>
+							</var>
+							<var>v_dc
+								<value>2.5</value>
+							</var>
+						</vars>
+						<origoptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>analog_integrated_circuit_labs</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR</value>
+							</option>
+							<option>state
+								<value>active</value>
+							</option>
+						</origoptions>
+					</test>
+					<test enabled="1">startup
+						<tool>ADE</tool>
+						<tooloptions>
+							<option>cell
+								<value>tb_pmu</value>
+							</option>
+							<option>lib
+								<value>cw_submission</value>
+							</option>
+							<option>sim
+								<value>spectre</value>
+							</option>
+							<option>view
+								<value>schematic_startup</value>
+							</option>
+							<option>path
+								<value>$AXL_SETUPDB_DIR/test_states</value>
+							</option>
+							<option>state
+								<value>Interactive.145</value>
 							</option>
 						</tooloptions>
 						<vars>
@@ -4678,1784 +6461,23 @@
 				</models>
 				<sortVariableValues>0</sortVariableValues>
 			</checkpoint>
-			<timestamp>Dec 6 01:13:05 2026</timestamp>
-			<uuid>{b2dc332b-0fca-4c63-9b68-e9197af3f602}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.115.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.115.rdb</simresults>
+			<timestamp>Dec 6 02:23:06 2026</timestamp>
+			<uuid>{c1e39539-79d6-4518-adb4-e5298c382941}</uuid>
+			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.145.rdb</resultsname>
+			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.145.rdb</simresults>
 			<rawdatadelstrategy>SaveAll
 				<simdatasavemode>All</simdatasavemode>
 			</rawdatadelstrategy>
 			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
 			<netlistdelstrategy>SaveAll</netlistdelstrategy>
 			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011305265</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.115</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.115</simdir>
+			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_022306674</localpsfdir>
+			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.145</psfdir>
+			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.145</simdir>
 			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
 			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.115.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.115.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.116
-			<checkpoint>
-				<jobcontrolmode>LSCS</jobcontrolmode>
-				<corners>
-					<corner enabled="1">_default</corner>
-					<corner enabled="1">NN
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"NN"</modelsection>
-							</model>
-						</models>
-					</corner>
-					<corner enabled="1">Corners
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
-							</model>
-						</models>
-					</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">PMU_VSWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1M</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_ISWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>1k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_STATIC_CURRENT
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1G</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<outputs></outputs>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">BGR_TEMP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>offset_TEMP_sweep
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_PSRR
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>PSRR_LDO_out
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_NOISE
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">startup
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic_startup</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.116</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>0.5p</value>
-							</var>
-							<var>r_load
-								<value>90</value>
-							</var>
-							<var>v_dc
-								<value>0</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<disabledtests>
-					<test>DC</test>
-				</disabledtests>
-				<checksasserts netlist="0">
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
-					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
-					<test netlist="0" netlistscope="all">DC</test>
-					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
-					<test netlist="0" netlistscope="all">startup</test>
-					<test netlist="0" netlistscope="all">BGR_TEMP</test>
-					<test netlist="0" netlistscope="all">PMU_PSRR</test>
-					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
-					<test netlist="0" netlistscope="all">PMU_NOISE</test>
-				</checksasserts>
-				<plottingoptions>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>plottingmode
-						<value>Append</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>autoplotmode
-						<value>Replace</value>
-					</plottingoption>
-				</plottingoptions>
-				<exploreroptions>
-					<exploreroption>waveformtemplate
-						<value>(None)</value>
-					</exploreroption>
-					<exploreroption>autoplotmode
-						<value>Replace</value>
-					</exploreroption>
-				</exploreroptions>
-				<incrementalsimulationoptions>
-					<incrementalSimulation>0</incrementalSimulation>
-				</incrementalsimulationoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<incrementalsimsetup>
-					<useincremental>0</useincremental>
-					<reusenetlist>0</reusenetlist>
-					<reusesaverunhist>0</reusesaverunhist>
-					<copyreferenceresults>1</copyreferenceresults>
-				</incrementalsimsetup>
-				<vars></vars>
-				<specs>
-					<spec>PMU_STATIC_CURRENT.Iq_LDO
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_LDO</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_STATIC_CURRENT.Iq_BGR
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_BGR</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.offset_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>offset_TEMP_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>2m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.average_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>average_TEMP_sweep</resname>
-						<specType>range</specType>
-						<min>1.245</min>
-						<max>1.255</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_LDO_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_LDO_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_BGR_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_BGR_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.average_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>average_V_sweep</resname>
-						<specType>range</specType>
-						<min>1.79</min>
-						<max>1.81</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.offset_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>offset_V_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>10m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-				</specs>
-				<models>
-					<model>gpdk.scs
-						<modeltest>All</modeltest>
-						<modelblock>Global</modelblock>
-					</model>
-				</models>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 6 01:14:37 2026</timestamp>
-			<uuid>{68443512-1d51-432f-a0ef-07e1f539d9d5}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.116.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.116.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011437674</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.116</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.116</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.116.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.116.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.117
-			<checkpoint>
-				<jobcontrolmode>LSCS</jobcontrolmode>
-				<corners>
-					<corner enabled="1">_default</corner>
-					<corner enabled="1">NN
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"NN"</modelsection>
-							</model>
-						</models>
-					</corner>
-					<corner enabled="1">Corners
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
-							</model>
-						</models>
-					</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">PMU_VSWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1M</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_ISWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>1k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_STATIC_CURRENT
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1G</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<outputs></outputs>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">BGR_TEMP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>offset_TEMP_sweep
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_PSRR
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>PSRR_LDO_out
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_NOISE
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">startup
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic_startup</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.117</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>0.5p</value>
-							</var>
-							<var>r_load
-								<value>90</value>
-							</var>
-							<var>v_dc
-								<value>0</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<disabledtests>
-					<test>DC</test>
-				</disabledtests>
-				<checksasserts netlist="0">
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
-					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
-					<test netlist="0" netlistscope="all">DC</test>
-					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
-					<test netlist="0" netlistscope="all">startup</test>
-					<test netlist="0" netlistscope="all">BGR_TEMP</test>
-					<test netlist="0" netlistscope="all">PMU_PSRR</test>
-					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
-					<test netlist="0" netlistscope="all">PMU_NOISE</test>
-				</checksasserts>
-				<plottingoptions>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>plottingmode
-						<value>Append</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>autoplotmode
-						<value>Replace</value>
-					</plottingoption>
-				</plottingoptions>
-				<exploreroptions>
-					<exploreroption>waveformtemplate
-						<value>(None)</value>
-					</exploreroption>
-					<exploreroption>autoplotmode
-						<value>Replace</value>
-					</exploreroption>
-				</exploreroptions>
-				<incrementalsimulationoptions>
-					<incrementalSimulation>0</incrementalSimulation>
-				</incrementalsimulationoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<incrementalsimsetup>
-					<useincremental>0</useincremental>
-					<reusenetlist>0</reusenetlist>
-					<reusesaverunhist>0</reusesaverunhist>
-					<copyreferenceresults>1</copyreferenceresults>
-				</incrementalsimsetup>
-				<vars></vars>
-				<specs>
-					<spec>PMU_STATIC_CURRENT.Iq_LDO
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_LDO</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_STATIC_CURRENT.Iq_BGR
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_BGR</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.offset_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>offset_TEMP_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>2m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.average_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>average_TEMP_sweep</resname>
-						<specType>range</specType>
-						<min>1.245</min>
-						<max>1.255</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_LDO_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_LDO_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_BGR_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_BGR_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.average_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>average_V_sweep</resname>
-						<specType>range</specType>
-						<min>1.79</min>
-						<max>1.81</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.offset_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>offset_V_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>10m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-				</specs>
-				<models>
-					<model>gpdk.scs
-						<modeltest>All</modeltest>
-						<modelblock>Global</modelblock>
-					</model>
-				</models>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 6 01:16:12 2026</timestamp>
-			<uuid>{917079b2-3e96-4043-9b93-43775f66ae7d}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.117.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.117.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011612976</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.117</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.117</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.117.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.117.log</runlogfile>
-			<schematicpoint></schematicpoint>
-			<test>all</test>
-		</historyentry>
-		<historyentry assemblerOrExplorer="assembler" roOrView="view" runningOrFinished="finished">Interactive.118
-			<checkpoint>
-				<jobcontrolmode>LSCS</jobcontrolmode>
-				<corners>
-					<corner enabled="1">_default</corner>
-					<corner enabled="1">NN
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"NN"</modelsection>
-							</model>
-						</models>
-					</corner>
-					<corner enabled="1">Corners
-						<models>
-							<model enabled="1">gpdk.scs
-								<modeltest>All</modeltest>
-								<modelblock>Global</modelblock>
-								<modelfile>/eda/cadence/pdk/gpdk180_v3.3/models/spectre/gpdk.scs</modelfile>
-								<modelsection>"FF" "FS" "SF" "SS"</modelsection>
-							</model>
-						</models>
-					</corner>
-				</corners>
-				<extensions>
-					<extension>Parasitics
-						<callback>_parSetupDBExtensionCB</callback>
-						<iconvalue></iconvalue>
-						<icontype></icontype>
-					</extension>
-				</extensions>
-				<currentmode>Single Run, Sweeps and Corners</currentmode>
-				<overwritehistory>0</overwritehistory>
-				<tests>
-					<test enabled="1">PMU_VSWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1M</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_ISWEEP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>1k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">PMU_STATIC_CURRENT
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>1G</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<outputs></outputs>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">BGR_TEMP
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1f</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>offset_TEMP_sweep
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_PSRR
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-						<outputs>
-							<output>PSRR_LDO_out
-								<evalType>point</evalType>
-							</output>
-						</outputs>
-					</test>
-					<test enabled="1">PMU_NOISE
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>1p</value>
-							</var>
-							<var>r_load
-								<value>10k</value>
-							</var>
-							<var>v_dc
-								<value>2.5</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR</value>
-							</option>
-							<option>state
-								<value>active</value>
-							</option>
-						</origoptions>
-					</test>
-					<test enabled="1">startup
-						<tool>ADE</tool>
-						<tooloptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>cw_submission</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic_startup</value>
-							</option>
-							<option>path
-								<value>$AXL_SETUPDB_DIR/test_states</value>
-							</option>
-							<option>state
-								<value>Interactive.118</value>
-							</option>
-						</tooloptions>
-						<vars>
-							<var>c_load
-								<value>0.5p</value>
-							</var>
-							<var>r_load
-								<value>90</value>
-							</var>
-							<var>v_dc
-								<value>0</value>
-							</var>
-						</vars>
-						<origoptions>
-							<option>cell
-								<value>tb_pmu</value>
-							</option>
-							<option>lib
-								<value>analog_integrated_circuit_labs</value>
-							</option>
-							<option>sim
-								<value>spectre</value>
-							</option>
-							<option>view
-								<value>schematic</value>
-							</option>
-						</origoptions>
-					</test>
-				</tests>
-				<disabledtests>
-					<test>DC</test>
-				</disabledtests>
-				<checksasserts netlist="0">
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_pmu_top_1</test>
-					<test netlist="0" netlistscope="all">PMU_VSWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_coursework_1</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs_tb_pmu_1</test>
-					<test netlist="0" netlistscope="all">DC</test>
-					<test netlist="0" netlistscope="all">PMU_ISWEEP</test>
-					<test netlist="0" netlistscope="all">analog_integrated_circuit_labs:tb_pmu:1</test>
-					<test netlist="0" netlistscope="all">startup</test>
-					<test netlist="0" netlistscope="all">BGR_TEMP</test>
-					<test netlist="0" netlistscope="all">PMU_PSRR</test>
-					<test netlist="0" netlistscope="all">PMU_STATIC_CURRENT</test>
-					<test netlist="0" netlistscope="all">PMU_NOISE</test>
-				</checksasserts>
-				<plottingoptions>
-					<plottingoption>waveformtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>plottingmode
-						<value>Append</value>
-					</plottingoption>
-					<plottingoption>plottype
-						<value>None</value>
-					</plottingoption>
-					<plottingoption>usewaveformtemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>useMaestroPlottingTemplate
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>allplottingtemplates
-						<value></value>
-					</plottingoption>
-					<plottingoption>defaultplottingtemplate
-						<value></value>
-					</plottingoption>
-					<plottingoption>distributedplot_enabled
-						<value>no</value>
-					</plottingoption>
-					<plottingoption>autoplotmode
-						<value>Replace</value>
-					</plottingoption>
-				</plottingoptions>
-				<exploreroptions>
-					<exploreroption>waveformtemplate
-						<value>(None)</value>
-					</exploreroption>
-					<exploreroption>autoplotmode
-						<value>Replace</value>
-					</exploreroption>
-				</exploreroptions>
-				<incrementalsimulationoptions>
-					<incrementalSimulation>0</incrementalSimulation>
-				</incrementalsimulationoptions>
-				<overwritehistoryname>Interactive.0</overwritehistoryname>
-				<incrementalsimsetup>
-					<useincremental>0</useincremental>
-					<reusenetlist>0</reusenetlist>
-					<reusesaverunhist>0</reusesaverunhist>
-					<copyreferenceresults>1</copyreferenceresults>
-				</incrementalsimsetup>
-				<vars></vars>
-				<specs>
-					<spec>PMU_STATIC_CURRENT.Iq_LDO
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_LDO</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_STATIC_CURRENT.Iq_BGR
-						<testname>PMU_STATIC_CURRENT</testname>
-						<resname>Iq_BGR</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>100u</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.offset_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>offset_TEMP_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>2m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>BGR_TEMP.average_TEMP_sweep
-						<testname>BGR_TEMP</testname>
-						<resname>average_TEMP_sweep</resname>
-						<specType>range</specType>
-						<min>1.245</min>
-						<max>1.255</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_LDO_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_LDO_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_PSRR.PSRR_BGR_100k
-						<testname>PMU_PSRR</testname>
-						<resname>PSRR_BGR_100k</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>-40</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.average_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>average_V_sweep</resname>
-						<specType>range</specType>
-						<min>1.79</min>
-						<max>1.81</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-					<spec>PMU_VSWEEP.offset_V_sweep
-						<testname>PMU_VSWEEP</testname>
-						<resname>offset_V_sweep</resname>
-						<specType>lt</specType>
-						<min></min>
-						<max>10m</max>
-						<target></target>
-						<tol></tol>
-					</spec>
-				</specs>
-				<models>
-					<model>gpdk.scs
-						<modeltest>All</modeltest>
-						<modelblock>Global</modelblock>
-					</model>
-				</models>
-				<sortVariableValues>0</sortVariableValues>
-			</checkpoint>
-			<timestamp>Dec 6 01:17:18 2026</timestamp>
-			<uuid>{e703e794-96eb-4bbc-a809-06d3dd0c2eab}</uuid>
-			<resultsname>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.118.rdb</resultsname>
-			<simresults>$AXL_SETUPDB_DIR/results/maestro/Interactive.118.rdb</simresults>
-			<rawdatadelstrategy>SaveAll
-				<simdatasavemode>All</simdatasavemode>
-			</rawdatadelstrategy>
-			<saveevalerrorstrategy>SaveNone</saveevalerrorstrategy>
-			<netlistdelstrategy>SaveAll</netlistdelstrategy>
-			<uselocalpsfdir>false</uselocalpsfdir>
-			<localpsfdir>/tmp/it102868.wks.bris.ac.uk_cy26535_011718723</localpsfdir>
-			<psfdir>/home/cy26535/simulation/cw_submission/tb_pmu/maestro/results/maestro/Interactive.118</psfdir>
-			<simdir>$AXL_PROJECT_DIR/cw_submission/tb_pmu/maestro/results/maestro/Interactive.118</simdir>
-			<gendatasheetplotsonsimulation>0</gendatasheetplotsonsimulation>
-			<loggingdatabasedir>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro</loggingdatabasedir>
-			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.118.log</runlog>
-			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.118.log</runlogfile>
+			<runlog>/home/cy26535/cw_submission/tb_pmu/maestro/results/maestro/Interactive.145.log</runlog>
+			<runlogfile>$AXL_SETUPDB_DIR/results/maestro/Interactive.145.log</runlogfile>
 			<schematicpoint></schematicpoint>
 			<test>all</test>
 		</historyentry>
